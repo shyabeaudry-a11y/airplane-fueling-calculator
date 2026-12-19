@@ -1,0 +1,57 @@
+Welcome to the Airplane Fueling Calculator!
+
+1. Add plane
+2. Print plane list
+3. Quit
+
+Enter a menu choice: 1
+
+Enter the tail number of the plane: N345EF
+Enter the maximum capacity per wing tank: 50
+Enter the current gallons in left wing tank: 34.5
+Enter the current gallons in right wing tank: 67.8
+Invalid entry. Enter a number between 0 and the maximum capacity.
+Enter the current gallons in right wing tank: 25.8
+
+N345EF needs 15.5 gallons for the left tank and 24.2 gallons for the right tank to reach maximum capacity.
+
+1. Add plane
+2. Print plane list
+3. Quit
+
+Enter a menu choice: 4
+Invalid menu choice. Enter 1, 2, or 3.
+
+Enter a menu choice: 1
+
+Enter the tail number of the plane: 287TC
+Invalid tail number. Must start with N.
+
+Enter the tail number of the plane: N287TC
+Enter the maximum capacity per wing tank: 65
+Enter the current gallons in left wing tank: 45.9
+Enter the current gallons in right wing tank: 38.6
+
+N287TC needs 19.1 gallons for the left tank and 26.4 gallons for the right tank to reach maximum capacity.
+
+1. Add plane
+2. Print plane list
+3. Quit
+
+Enter a menu choice: 2
+
+Tail-Number  Max Capacity   Left Current   Right Current  Left Needed  Right Needed
+------------ -------------- -------------- -------------- ------------ ------------
+N345EF       50             34.5           25.8           15.5         24.2        
+N287TC       65             45.9           38.6           19.1         26.4        
+
+1. Add plane
+2. Print plane list
+3. Quit
+
+Enter a menu choice: 3
+
+You fueled 2 plane(s) and pumped a total of 85.2 gallons of Avgas!
+The average gallons pumped per plane was 42.6 gallons of Avgas!
+
+Have a safe flight!
