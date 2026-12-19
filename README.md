@@ -37,6 +37,9 @@ Download the 'main.py' file and run it using Python 3:
 ```bash
 python main.py
 ```
+## Example Output
+
+An [example program run](example_output.txt) is provided to demonstrate the program's functionality, including input validation, aircraft record management, formatted table output, and summary statistics using sample data.
 
 ## Project Developement
 
